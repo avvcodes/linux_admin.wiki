@@ -11,4 +11,7 @@ Linux Commands
  this is to run commands based on history command number
 8. !! (for recent command)
 9. !-2(from below commands list,it will execute 3rd command)
-10. 
+10. history -d 12 (deletes the command on line number 12)
+11. history -c  (deletes all commands)
+12. put a space infront of a command it won't store that command in history (it applies only for ubuntu )
+13. echo $HISTCONTROL (command controls the characters of history)
