@@ -7,11 +7,19 @@ Linux Commands
 6. linux commands are case sensitive (small & capital letter can be treated differently)
 7. history (gives list of commands then you can run any command based on number ! number see below image)
 
-![image](https://user-images.githubusercontent.com/96523990/161815347-e35a02a3-24f4-456c-bba8-a1ba5fba3401.png)
- this is to run commands based on history command number
-8. !! (for recent command)
-9. !-2(from below commands list,it will execute 3rd command)
-10. history -d 12 (deletes the command on line number 12)
-11. history -c  (deletes all commands)
-12. put a space infront of a command it won't store that command in history (it applies only for ubuntu )
-13. echo $HISTCONTROL (command controls the characters of history)
+8. ![image](https://user-images.githubusercontent.com/96523990/161815347-e35a02a3-24f4-456c-bba8-a1ba5fba3401.png)
+     this is to run commands based on history command number
+9. !! (for recent command)
+10. !-2(from below commands list,it will execute 3rd command)
+11. history -d 12 (deletes the command on line number 12)
+12. history -c  (deletes all commands)
+13. put a space infront of a command it won't store that command in history (it applies only for ubuntu )
+14. echo $HISTCONTROL (command controls the characters of history)
+15. ping -c 1 8.8.8.8 (to check internet connection, it will ping google server, here 1 means send 1 packet to dns)
+16. ls (to list files)
+17. ls -l /etc/ (-l means long list of files in folder etc)
+18. ls -a OR ls --all (gives list of all files including hidden files)
+19. ls -lh --all /var/ (you can cobine multiple letters together -l -h -a or -lah, h is for short format)
+20. df (disk space in filesystem) 
+21. man COMMAND NAME (gives manual for command)
+22. man cat (controls- move up and down arrows, forward ctrl+f, backward ctrl+b , 
