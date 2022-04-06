@@ -22,4 +22,11 @@ Linux Commands
 19. ls -lh --all /var/ (you can cobine multiple letters together -l -h -a or -lah, h is for short format)
 20. df (disk space in filesystem) 
 21. man COMMAND NAME (gives manual for command)
-22. man cat (controls- move up and down arrows, forward ctrl+f, backward ctrl+b , 
+22. man cat (controls- move up and down arrows, forward ctrl+f, backward ctrl+b , g upper end, G lower end, h for help, search by using /search term, n next , shift+n backwards search terms)
+23. to check command is executable or not, using type COMMAND_NAME
+24. cd --help, ls --help
+25. man -k "ifconfig" and man -k "copy files" (searches for the words in manuals)
+    ![image](https://user-images.githubusercontent.com/96523990/162032055-df206433-6078-4345-839a-cd0a2463b668.png)
+26. 
+
+
