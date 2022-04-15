@@ -27,6 +27,9 @@ Linux Commands
 24. cd --help, ls --help
 25. man -k "ifconfig" and man -k "copy files" (searches for the words in manuals)
     ![image](https://user-images.githubusercontent.com/96523990/162032055-df206433-6078-4345-839a-cd0a2463b668.png)
-26. 
+26. Ctrl+L clears the screen in terminal
+27. Ctrl+A to move cursor to start of the line, Ctrl+E to the end
+28. adding date and time to history 
+![image](https://user-images.githubusercontent.com/96523990/163535080-cdf91b18-c749-42fa-96da-d89d8379663f.png)
 
 
